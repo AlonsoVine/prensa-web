@@ -7,7 +7,7 @@ import { es, type Clave } from "./src/i18n/es.ts";
 const PUERTO = 4173;
 
 // Dirección pública prevista (GitHub Pages). Las metas de compartir la necesitan absoluta.
-const SITIO = process.env.PRENSA_SITIO ?? "https://alonsovine.github.io/prensa-web/";
+const SITIO = process.env.PRENSA_SITIO ?? "https://prensa.alonsovine.com/";
 
 const VALORES: Record<string, string> = {
   sitio: SITIO,

@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://alonsovine.github.io/prensa-web/"><img src="docs/banner.svg" alt="Prensa: tus listas, prensadas en MP3" width="100%"></a>
+<a href="https://prensa.alonsovine.com/"><img src="docs/banner.svg" alt="Prensa: tus listas, prensadas en MP3" width="100%"></a>
 
 ### La web de presentación y descarga de Prensa
 
-**[→ alonsovine.github.io/prensa-web](https://alonsovine.github.io/prensa-web/)** &nbsp;·&nbsp; [Descargas v0.2.0](https://github.com/AlonsoVine/prensa-web/releases/tag/v0.2.0) &nbsp;·&nbsp; [English](https://alonsovine.github.io/prensa-web/?lang=en)
+**[→ prensa.alonsovine.com](https://prensa.alonsovine.com/)** &nbsp;·&nbsp; [Descargas v0.2.0](https://github.com/AlonsoVine/prensa-web/releases/tag/v0.2.0) &nbsp;·&nbsp; [English](https://prensa.alonsovine.com/?lang=en)
 
 ![Vite](https://img.shields.io/badge/Vite-15120f?style=flat-square&logo=vite&logoColor=efe7d6)
 ![TypeScript](https://img.shields.io/badge/TypeScript-15120f?style=flat-square&logo=typescript&logoColor=efe7d6)
@@ -187,9 +187,9 @@ PRS-001 · Lado A · 33⅓ rpm · Hecho en Madrid.
 <td>
 
 **Producción**<br>
-[Alonso Viñé](https://alonsovine.github.io/portfolioR/), desarrollador y guitarrista. Prensa empezó como **ForYouToBe**, un script de Python, y acabó siendo una app con su propia sala de máquinas.
+[Alonso Viñé](https://alonsovine.com/), desarrollador y guitarrista. Prensa empezó como **ForYouToBe**, un script de Python, y acabó siendo una app con su propia sala de máquinas.
 
-[Portfolio](https://alonsovine.github.io/portfolioR/) · [GitHub](https://github.com/AlonsoVine) · [LinkedIn](https://www.linkedin.com/in/alonso-vi%C3%B1%C3%A9-barrancos/)
+[Portfolio](https://alonsovine.com/) · [GitHub](https://github.com/AlonsoVine) · [LinkedIn](https://www.linkedin.com/in/alonso-vi%C3%B1%C3%A9-barrancos/)
 
 </td>
 </tr>

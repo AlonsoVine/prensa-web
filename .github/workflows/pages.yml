@@ -31,7 +31,7 @@ jobs:
         env:
           # Los instaladores se bajan de la release (los de Linux pasan de 100 MB).
           VITE_DESCARGAS: https://github.com/${{ github.repository }}/releases/download/v0.2.0/
-          PRENSA_SITIO: https://alonsovine.github.io/prensa-web/
+          PRENSA_SITIO: https://prensa.alonsovine.com/
         run: |
           npm run build
           rm -rf dist/descargas
